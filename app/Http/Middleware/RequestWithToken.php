@@ -14,16 +14,16 @@ class RequestWithToken
     /**
      * Handle an incoming request.
      *
-     * @param  \Closure(\Illuminate\Http\Request): (\Symfony\Component\HttpFoundation\Response)  $next
+     * @param  Closure(Request): (Response)  $next
      */
-    public function handle(Request $request, Closure $next, $isOn = false): Response
+    public function handle(Request $request, Closure $next, bool $isOn = false): Response
     {
         if($isOn){
-    		$token = $request->input('token');
-			if (empty($token)) {
+            $token = $request->input('token');
+            if (empty($token)) {
                 return abort(403, trans('auth.unauthorized'));
-			}
-    	}
+            }
+        }
 
         return $next($request);
     }

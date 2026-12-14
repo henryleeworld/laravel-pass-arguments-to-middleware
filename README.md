@@ -1,4 +1,4 @@
-# Laravel 12 傳遞中介層參數
+# Laravel 13 傳遞中介層參數
 
 引入 timacdonald 的 has-parameters 套件來擴增一種特性，允許你以更類似於 PHP 的方式將參數傳遞給 Laravel 中介層。
 
@@ -26,8 +26,8 @@ $ php artisan migrate
 ----
 
 ## 畫面截圖
-![](https://i.imgur.com/bHRmlZH.png)
+![](https://i.imgur.com/6bMAWCo.png)
 > 如果沒有查詢字串參數 token，視為未經授權的行為
 
-![](https://i.imgur.com/Tgio59s.png)
+![](https://i.imgur.com/88FUHYQ.png)
 > 如果有查詢字串參數 token，則可以進行首頁瀏覽
